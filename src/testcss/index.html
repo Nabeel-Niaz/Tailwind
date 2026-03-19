@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test CSS</title>
+  <link rel="stylesheet" href="../output.css">
+</head>
+<body>
+<!-- **** Equal Elements  -->
+  <!-- Handeling with 2 Elements  -->
+<div class="m-4 grid gap-4 sm:grid-cols-2  grid-cols-2 ">
+  <div class="min-h-25 rounded bg-orange-500">1</div>
+  <div class="min-h-25 rounded bg-teal-500">2</div>
+</div>
+
+<!-- Handeling with 3 Equal Elements  -->
+<div class="m-4 grid gap-4 sm:grid-cols-3">
+  <div class="min-h-25 rounded bg-orange-500 shadow-2xl">1</div>
+  <div class="min-h-25 rounded bg-teal-500 shadow-2xl">2</div>
+  <div class="min-h-25 rounded bg-yellow-500 shadow-2xl">3</div>
+</div>
+
+<!-- Handeling with 2 unequal elements  -->
+ <div class="m-4 grid gap-4 sm:grid-cols-12">
+  <div class="min-h-25 rounded bg-orange-500 shadow-2xl sm:col-span-2">1</div>
+  <div class="min-h-25 rounded bg-teal-500 shadow-2xl col-span-10">2</div>
+</div>
+  
+<!-- 3 Unequal Elements -->
+ <div class="m-4 grid gap-4 sm:grid-cols-12">
+  <div class="min-h-25 rounded bg-orange-500 shadow-2xl sm:col-span-3"></div>
+  <div class="min-h-25 rounded bg-teal-500 shadow-2xl sm:col-span-7"></div>
+  <div class="min-h-25 rounded bg-red-500 shadow-2xl sm:col-span-2"></div>
+</div>
+
+
+<!-- Hide a targeted element -->
+</body><div class="m-4 grid gap-4 sm:grid-cols-12">
+  <div class="min-h-25 rounded bg-orange-500 shadow-2xl sm:col-span-3 hidden sm:block"></div>
+  <div class="min-h-25 rounded bg-teal-500 shadow-2xl sm:col-span-7"></div>
+  <div class="min-h-25 rounded bg-red-500 shadow-2xl sm:col-span-2 sm:block hidden"></div>
+</div>
+</html>
